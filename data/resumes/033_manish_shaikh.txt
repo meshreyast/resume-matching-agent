@@ -1,0 +1,16 @@
+Manish Shaikh
+Full Stack Developer
+
+Summary
+Full Stack Developer with 8 years of experience.
+
+Skills
+React, Node.js, JavaScript, Jest, SQL, TypeScript
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using React and Node.js.
+- Improved release quality and performance with Jest.
+
+Education
+B.E. Computer Engineering

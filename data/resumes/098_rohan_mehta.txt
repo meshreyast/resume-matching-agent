@@ -1,0 +1,16 @@
+Rohan Mehta
+Junior Web Developer
+
+Summary
+Junior Web Developer with 2 years of experience.
+
+Skills
+HTML, Git, React, Tailwind CSS
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using HTML and Git.
+- Improved release quality and performance with React.
+
+Education
+B.E. Computer Engineering

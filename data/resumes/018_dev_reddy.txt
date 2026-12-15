@@ -1,0 +1,15 @@
+Dev Reddy
+Angular Developer
+
+Summary
+Angular Developer with 3 years of experience.
+
+Skills
+HTML, Figma, CSS, CI/CD, Jest, REST APIs
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using CI/CD and Jest.
+
+Education
+B.E. Computer Engineering

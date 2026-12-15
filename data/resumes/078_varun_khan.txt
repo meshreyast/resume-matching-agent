@@ -1,0 +1,16 @@
+Varun Khan
+Full Stack Developer
+
+Summary
+Full Stack Developer with 7 years of experience.
+
+Skills
+React, Node.js, JavaScript, Jest, MongoDB, AWS, TypeScript, SQL, Docker
+
+Experience
+Jan 2019 - Present, Example Systems
+- Built customer-facing features using Node.js and JavaScript.
+- Improved release quality and performance with SQL.
+
+Education
+B.E. Computer Engineering

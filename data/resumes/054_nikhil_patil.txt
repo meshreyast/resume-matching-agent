@@ -1,0 +1,16 @@
+Nikhil Patil
+Full Stack Developer
+
+Summary
+Full Stack Developer with 10 years of experience.
+
+Skills
+React, Node.js, JavaScript, SQL, MongoDB, Jest, TypeScript, Docker
+
+Experience
+Jan 2016 - Present, Example Systems
+- Built customer-facing features using Node.js and JavaScript.
+- Improved release quality and performance with SQL.
+
+Education
+B.E. Computer Engineering

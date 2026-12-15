@@ -1,0 +1,17 @@
+Vaishnavi Das
+Python Developer
+
+Summary
+Python Developer with 3 years of experience.
+
+Skills
+Python, Django, SQL, Docker, Machine Learning, REST APIs, AWS
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using Python and SQL.
+- Improved release quality and performance with Machine Learning.
+- Improved release quality and performance with AWS.
+
+Education
+B.E. Computer Engineering

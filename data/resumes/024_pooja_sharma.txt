@@ -1,0 +1,17 @@
+Pooja Sharma
+Frontend Engineer
+
+Summary
+Frontend Engineer with 10 years of experience.
+
+Skills
+TypeScript, HTML, CSS, Jest, Docker, AWS, Cypress
+
+Experience
+Jan 2016 - Present, Example Systems
+- Built customer-facing features using HTML and Jest.
+- Improved release quality and performance with Docker.
+- Improved release quality and performance with Cypress.
+
+Education
+B.E. Computer Engineering

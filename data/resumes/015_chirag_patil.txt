@@ -1,0 +1,17 @@
+Chirag Patil
+Backend Engineer
+
+Summary
+Backend Engineer with 8 years of experience.
+
+Skills
+Java, Spring Boot, SQL, Kubernetes, REST APIs
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using Java and Kubernetes.
+- Improved release quality and performance with REST APIs.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

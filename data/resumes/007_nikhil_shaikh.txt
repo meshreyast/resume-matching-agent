@@ -1,0 +1,15 @@
+Nikhil Shaikh
+Full Stack Developer
+
+Summary
+Full Stack Developer with 7 years of experience.
+
+Skills
+React, JavaScript, Docker, REST APIs, Spring Boot
+
+Experience
+Jan 2019 - Present, Example Systems
+- Built customer-facing features using Docker and REST APIs.
+
+Education
+B.E. Computer Engineering

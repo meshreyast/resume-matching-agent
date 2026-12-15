@@ -1,0 +1,16 @@
+Ananya Gupta
+Junior Web Developer
+
+Summary
+Junior Web Developer with 1 years of experience.
+
+Skills
+JavaScript, HTML, CSS, React
+
+Experience
+Jan 2025 - Present, Example Systems
+- Built customer-facing features using JavaScript and HTML.
+- Improved release quality and performance with CSS.
+
+Education
+B.E. Computer Engineering

@@ -1,0 +1,17 @@
+Nikhil Menon
+Python Developer
+
+Summary
+Python Developer with 7 years of experience.
+
+Skills
+Python, Django, SQL, AWS, Machine Learning, Docker
+
+Experience
+Jan 2019 - Present, Example Systems
+- Built customer-facing features using AWS and Machine Learning.
+- Improved release quality and performance with Docker.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

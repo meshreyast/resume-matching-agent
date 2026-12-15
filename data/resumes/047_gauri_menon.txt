@@ -1,0 +1,16 @@
+Gauri Menon
+Angular Developer
+
+Summary
+Angular Developer with 7 years of experience.
+
+Skills
+Angular, TypeScript, CI/CD, CSS, REST APIs, Jest
+
+Experience
+Jan 2019 - Present, Example Systems
+- Built customer-facing features using Angular and CSS.
+- Improved release quality and performance with Jest.
+
+Education
+B.E. Computer Engineering

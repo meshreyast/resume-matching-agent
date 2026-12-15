@@ -1,0 +1,15 @@
+Chirag Bose
+Python Developer
+
+Summary
+Python Developer with 3 years of experience.
+
+Skills
+Python, Django, SQL, AWS, Docker
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using Django and AWS.
+
+Education
+B.E. Computer Engineering

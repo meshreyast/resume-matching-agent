@@ -1,0 +1,16 @@
+Nikhil Joshi
+Angular Developer
+
+Summary
+Angular Developer with 4 years of experience.
+
+Skills
+Angular, TypeScript, HTML, Jest, CSS, Figma, CI/CD, REST APIs
+
+Experience
+Jan 2022 - Present, Example Systems
+- Built customer-facing features using TypeScript and Figma.
+- Improved release quality and performance with REST APIs.
+
+Education
+B.E. Computer Engineering

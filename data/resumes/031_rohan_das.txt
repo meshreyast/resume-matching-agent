@@ -1,0 +1,16 @@
+Rohan Das
+Angular Developer
+
+Summary
+Angular Developer with 5 years of experience.
+
+Skills
+Angular, TypeScript, HTML, CSS, CI/CD, REST APIs, Figma, Jest
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using CSS and REST APIs.
+- Improved release quality and performance with Jest.
+
+Education
+B.E. Computer Engineering

@@ -1,0 +1,18 @@
+Siddharth Rao
+Junior Web Developer
+
+Summary
+Junior Web Developer with 2 years of experience.
+
+Skills
+JavaScript, HTML, CSS, Tailwind CSS, Git, React, Figma
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using JavaScript and HTML.
+- Improved release quality and performance with CSS.
+- Designed and maintained modules in Git, working closely with designers.
+- Improved release quality and performance with Figma.
+
+Education
+B.E. Computer Engineering

@@ -1,0 +1,17 @@
+Manish Reddy
+Full Stack Developer
+
+Summary
+Full Stack Developer with 2 years of experience.
+
+Skills
+React, Node.js, JavaScript, Docker, AWS, Jest, SQL
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using React and JavaScript.
+- Improved release quality and performance with Docker.
+- Designed and maintained modules in Jest, working closely with designers.
+
+Education
+B.E. Computer Engineering

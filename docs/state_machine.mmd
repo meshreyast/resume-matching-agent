@@ -1,0 +1,18 @@
+flowchart TD
+    S([START]) --> P[Parse JD]
+    P --> E[Extract Requirements<br/><i>must-have / nice-to-have / years</i>]
+    E --> R[Search Resumes<br/><b>Round 1:</b> 100 to top 10]
+    R --> K[Rank Candidates<br/><b>Round 2:</b> deep analysis]
+    K --> C[Recommend<br/><b>Round 3:</b> hire / borderline / no hire]
+    C --> G[Generate Report]
+    G --> H{{Human Feedback<br/><i>interrupt and wait</i>}}
+    H -->|new search or new JD| P
+    H -->|change requirements| E
+    H -->|compare| F1[Compare]
+    H -->|why / gaps| F2[Explain]
+    H -->|questions| F3[Questions]
+    H -->|hire advice| F4[Recommendations]
+    H -->|file tasks| F5[Files<br/>show, save, read, search]
+    H -->|unclear| F6[Help]
+    F1 & F2 & F3 & F4 & F5 & F6 --> H
+    H -->|done| X([END])

@@ -1,0 +1,17 @@
+Kavya Gupta
+Frontend Engineer
+
+Summary
+Frontend Engineer with 1 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Jest, MUI, Tailwind CSS, Docker
+
+Experience
+Jan 2025 - Present, Example Systems
+- Built customer-facing features using TypeScript and JavaScript.
+- Improved release quality and performance with HTML.
+- Improved release quality and performance with MUI.
+
+Education
+B.E. Computer Engineering

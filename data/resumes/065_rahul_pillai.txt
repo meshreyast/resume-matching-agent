@@ -1,0 +1,15 @@
+Rahul Pillai
+Angular Developer
+
+Summary
+Angular Developer with 4 years of experience.
+
+Skills
+Angular, TypeScript, HTML, Figma
+
+Experience
+Jan 2022 - Present, Example Systems
+- Built customer-facing features using Angular and HTML.
+
+Education
+B.E. Computer Engineering

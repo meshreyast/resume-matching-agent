@@ -1,0 +1,16 @@
+Tarun Sharma
+Backend Engineer
+
+Summary
+Backend Engineer with 3 years of experience.
+
+Skills
+Java, Spring Boot, SQL, Docker, AWS, Kubernetes
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using Java and Docker.
+- Improved release quality and performance with AWS.
+
+Education
+B.E. Computer Engineering

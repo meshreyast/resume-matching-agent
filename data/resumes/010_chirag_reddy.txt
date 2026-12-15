@@ -1,0 +1,17 @@
+Chirag Reddy
+Python Developer
+
+Summary
+Python Developer with 6 years of experience.
+
+Skills
+Python, Django, SQL, Docker, Machine Learning
+
+Experience
+Jan 2020 - Present, Example Systems
+- Built customer-facing features using Python and Django.
+- Improved release quality and performance with SQL.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

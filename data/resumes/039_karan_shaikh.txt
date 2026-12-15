@@ -1,0 +1,19 @@
+Karan Shaikh
+Backend Engineer
+
+Summary
+Backend Engineer with 8 years of experience.
+
+Skills
+Java, Spring Boot, SQL, AWS, REST APIs, CI/CD, Kubernetes, Docker
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using Java and Spring Boot.
+- Improved release quality and performance with SQL.
+- Designed and maintained modules in REST APIs, working closely with designers.
+- Improved release quality and performance with Docker.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

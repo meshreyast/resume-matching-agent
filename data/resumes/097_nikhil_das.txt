@@ -1,0 +1,17 @@
+Nikhil Das
+Backend Engineer
+
+Summary
+Backend Engineer with 4 years of experience.
+
+Skills
+Java, SQL, CI/CD, Docker, Kubernetes
+
+Experience
+Jan 2022 - Present, Example Systems
+- Built customer-facing features using Java and SQL.
+- Improved release quality and performance with CI/CD.
+- Improved release quality and performance with Kubernetes.
+
+Education
+B.E. Computer Engineering

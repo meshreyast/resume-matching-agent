@@ -1,0 +1,16 @@
+Karan Das
+Python Developer
+
+Summary
+Python Developer with 5 years of experience.
+
+Skills
+Python, Django, SQL, AWS, Machine Learning
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using Django and AWS.
+- Improved release quality and performance with Machine Learning.
+
+Education
+B.E. Computer Engineering

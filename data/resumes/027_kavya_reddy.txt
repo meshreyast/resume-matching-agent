@@ -1,0 +1,16 @@
+Kavya Reddy
+Frontend Engineer
+
+Summary
+Frontend Engineer with 7 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Next.js
+
+Experience
+Jan 2019 - Present, Example Systems
+- Built customer-facing features using TypeScript and HTML.
+- Improved release quality and performance with CSS.
+
+Education
+B.E. Computer Engineering

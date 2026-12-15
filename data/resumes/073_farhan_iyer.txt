@@ -1,0 +1,15 @@
+Farhan Iyer
+Angular Developer
+
+Summary
+Angular Developer with 2 years of experience.
+
+Skills
+Angular, TypeScript, Jest, REST APIs, CSS
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using Angular and TypeScript.
+
+Education
+B.E. Computer Engineering

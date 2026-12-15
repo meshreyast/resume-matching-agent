@@ -1,0 +1,16 @@
+Meera Pillai
+Python Developer
+
+Summary
+Python Developer with 5 years of experience.
+
+Skills
+Python, Django, SQL, Machine Learning, Docker, REST APIs
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using Django and SQL.
+- Improved release quality and performance with Docker.
+
+Education
+B.E. Computer Engineering

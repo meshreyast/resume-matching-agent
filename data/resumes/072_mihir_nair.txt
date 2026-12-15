@@ -1,0 +1,16 @@
+Mihir Nair
+Full Stack Developer
+
+Summary
+Full Stack Developer with 4 years of experience.
+
+Skills
+Node.js, REST APIs, TypeScript, Docker, Jest
+
+Experience
+Jan 2022 - Present, Example Systems
+- Built customer-facing features using Node.js and REST APIs.
+- Improved release quality and performance with TypeScript.
+
+Education
+B.E. Computer Engineering

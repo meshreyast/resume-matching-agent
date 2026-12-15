@@ -1,0 +1,16 @@
+Arjun Khan
+Angular Developer
+
+Summary
+Angular Developer with 6 years of experience.
+
+Skills
+Angular, TypeScript, HTML, CSS, Jest
+
+Experience
+Jan 2020 - Present, Example Systems
+- Improved release quality and performance with Jest.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

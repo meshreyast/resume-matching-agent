@@ -1,0 +1,18 @@
+John Mathews
+Senior Frontend Engineer
+
+Summary
+Senior Frontend Engineer with 6 years of experience.
+
+Skills
+React, TypeScript, Redux, JavaScript, Jest, REST APIs, Docker, CSS
+
+Experience
+Jan 2020 - Present, Example Systems
+- Built customer-facing features using React and TypeScript.
+- Improved release quality and performance with Redux.
+- Designed and maintained modules in REST APIs, working closely with designers.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

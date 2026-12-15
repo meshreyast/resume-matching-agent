@@ -1,0 +1,16 @@
+Manish Kulkarni
+Backend Engineer
+
+Summary
+Backend Engineer with 10 years of experience.
+
+Skills
+Java, Spring Boot, SQL, Docker, Kubernetes, AWS, CI/CD, REST APIs
+
+Experience
+Jan 2016 - Present, Example Systems
+- Built customer-facing features using Docker and AWS.
+- Improved release quality and performance with CI/CD.
+
+Education
+B.E. Computer Engineering

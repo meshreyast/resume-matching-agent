@@ -1,0 +1,17 @@
+Nikhil Sharma
+Frontend Engineer
+
+Summary
+Frontend Engineer with 8 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, GraphQL, REST APIs, Zustand
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using React and JavaScript.
+- Improved release quality and performance with GraphQL.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

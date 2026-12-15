@@ -1,0 +1,17 @@
+Priya Joshi
+Full Stack Developer
+
+Summary
+Full Stack Developer with 8 years of experience.
+
+Skills
+React, Node.js, MongoDB, AWS, REST APIs, Spring Boot, Jest, TypeScript
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using React and AWS.
+- Improved release quality and performance with TypeScript.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

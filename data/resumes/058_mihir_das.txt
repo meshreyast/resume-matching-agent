@@ -1,0 +1,17 @@
+Mihir Das
+Python Developer
+
+Summary
+Python Developer with 6 years of experience.
+
+Skills
+Python, Django, SQL, REST APIs, Machine Learning
+
+Experience
+Jan 2020 - Present, Example Systems
+- Built customer-facing features using Python and Django.
+- Improved release quality and performance with SQL.
+- Improved release quality and performance with Machine Learning.
+
+Education
+B.E. Computer Engineering

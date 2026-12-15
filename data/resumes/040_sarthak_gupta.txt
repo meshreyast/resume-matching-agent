@@ -1,0 +1,16 @@
+Sarthak Gupta
+Backend Engineer
+
+Summary
+Backend Engineer with 5 years of experience.
+
+Skills
+Spring Boot, SQL, Kubernetes
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using Spring Boot and SQL.
+- Improved release quality and performance with Kubernetes.
+
+Education
+B.E. Computer Engineering

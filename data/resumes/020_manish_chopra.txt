@@ -1,0 +1,16 @@
+Manish Chopra
+Angular Developer
+
+Summary
+Angular Developer with 3 years of experience.
+
+Skills
+TypeScript, HTML, Jest, CSS, CI/CD, REST APIs
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using HTML and CSS.
+- Improved release quality and performance with CI/CD.
+
+Education
+B.E. Computer Engineering

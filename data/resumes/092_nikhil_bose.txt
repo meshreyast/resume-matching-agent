@@ -1,0 +1,17 @@
+Nikhil Bose
+Backend Engineer
+
+Summary
+Backend Engineer with 9 years of experience.
+
+Skills
+Java, Spring Boot, SQL, Kubernetes, AWS
+
+Experience
+Jan 2017 - Present, Example Systems
+- Built customer-facing features using Java and Kubernetes.
+- Improved release quality and performance with AWS.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

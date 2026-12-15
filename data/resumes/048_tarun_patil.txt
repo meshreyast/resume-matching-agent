@@ -1,0 +1,18 @@
+Tarun Patil
+Angular Developer
+
+Summary
+Angular Developer with 7 years of experience.
+
+Skills
+Angular, TypeScript, Figma, CSS, Jest, REST APIs
+
+Experience
+Jan 2019 - Present, Example Systems
+- Built customer-facing features using Angular and TypeScript.
+- Improved release quality and performance with CSS.
+- Improved release quality and performance with REST APIs.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

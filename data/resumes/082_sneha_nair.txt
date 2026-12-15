@@ -1,0 +1,15 @@
+Sneha Nair
+Full Stack Developer
+
+Summary
+Full Stack Developer with 4 years of experience.
+
+Skills
+React, Node.js, Jest, TypeScript
+
+Experience
+Jan 2022 - Present, Example Systems
+- Improved release quality and performance with TypeScript.
+
+Education
+B.E. Computer Engineering

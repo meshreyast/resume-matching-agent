@@ -1,0 +1,17 @@
+Sameer Menon
+Frontend Engineer
+
+Summary
+Frontend Engineer with 2 years of experience.
+
+Skills
+TypeScript, JavaScript, HTML, CSS, Cypress, Zustand, Tailwind CSS, CI/CD, Next.js
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using JavaScript and CSS.
+- Improved release quality and performance with Zustand.
+- Designed and maintained modules in CI/CD, working closely with designers.
+
+Education
+B.E. Computer Engineering

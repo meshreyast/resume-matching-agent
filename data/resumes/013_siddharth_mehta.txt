@@ -1,0 +1,17 @@
+Siddharth Mehta
+Full Stack Developer
+
+Summary
+Full Stack Developer with 2 years of experience.
+
+Skills
+React, Node.js, JavaScript, Spring Boot, MongoDB, Docker, REST APIs, Jest
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using React and Node.js.
+- Improved release quality and performance with JavaScript.
+- Improved release quality and performance with Jest.
+
+Education
+B.E. Computer Engineering

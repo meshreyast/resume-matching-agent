@@ -1,0 +1,16 @@
+Deepa Bhat
+Python Developer
+
+Summary
+Python Developer with 5 years of experience.
+
+Skills
+Python, Django, SQL, REST APIs, AWS, Machine Learning, Docker
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using Python and Django.
+- Improved release quality and performance with REST APIs.
+
+Education
+B.E. Computer Engineering

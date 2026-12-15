@@ -1,0 +1,17 @@
+Mihir Rao
+Frontend Engineer
+
+Summary
+Frontend Engineer with 9 years of experience.
+
+Skills
+React, JavaScript, CSS, REST APIs, Next.js, CI/CD, MUI, Cypress, GraphQL
+
+Experience
+Jan 2017 - Present, Example Systems
+- Built customer-facing features using React and JavaScript.
+- Improved release quality and performance with CSS.
+- Designed and maintained modules in MUI, working closely with designers.
+
+Education
+B.E. Computer Engineering

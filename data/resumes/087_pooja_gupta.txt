@@ -1,0 +1,18 @@
+Pooja Gupta
+Frontend Engineer
+
+Summary
+Frontend Engineer with 8 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Next.js, Docker
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using React and JavaScript.
+- Improved release quality and performance with HTML.
+- Improved release quality and performance with Next.js.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

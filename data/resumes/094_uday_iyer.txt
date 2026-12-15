@@ -1,0 +1,17 @@
+Uday Iyer
+Frontend Engineer
+
+Summary
+Frontend Engineer with 9 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Accessibility, REST APIs, TanStack Query, Docker, Cypress
+
+Experience
+Jan 2017 - Present, Example Systems
+- Built customer-facing features using TypeScript and JavaScript.
+- Improved release quality and performance with HTML.
+- Designed and maintained modules in Accessibility, working closely with designers.
+
+Education
+B.E. Computer Engineering

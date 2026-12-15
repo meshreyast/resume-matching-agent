@@ -1,0 +1,15 @@
+Aditi Bose
+Full Stack Developer
+
+Summary
+Full Stack Developer with 3 years of experience.
+
+Skills
+Node.js, JavaScript, Docker, MongoDB
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using Node.js and Docker.
+
+Education
+B.E. Computer Engineering

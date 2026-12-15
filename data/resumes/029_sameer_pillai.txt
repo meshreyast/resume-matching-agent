@@ -1,0 +1,16 @@
+Sameer Pillai
+Python Developer
+
+Summary
+Python Developer with 5 years of experience.
+
+Skills
+Python, Django, AWS, Machine Learning, REST APIs, Docker
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using AWS and REST APIs.
+- Improved release quality and performance with Docker.
+
+Education
+B.E. Computer Engineering

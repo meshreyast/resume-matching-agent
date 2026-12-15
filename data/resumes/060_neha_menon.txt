@@ -1,0 +1,17 @@
+Neha Menon
+Frontend Engineer
+
+Summary
+Frontend Engineer with 8 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, GraphQL, Cypress, REST APIs, TanStack Query, CI/CD, Zustand
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using JavaScript and GraphQL.
+- Improved release quality and performance with Cypress.
+- Designed and maintained modules in TanStack Query, working closely with designers.
+
+Education
+B.E. Computer Engineering

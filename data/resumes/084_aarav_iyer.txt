@@ -1,0 +1,16 @@
+Aarav Iyer
+Frontend Engineer
+
+Summary
+Frontend Engineer with 1 years of experience.
+
+Skills
+React, TypeScript, HTML, CSS, Tailwind CSS, MUI, Zustand
+
+Experience
+Jan 2025 - Present, Example Systems
+- Built customer-facing features using React and CSS.
+- Improved release quality and performance with MUI.
+
+Education
+B.E. Computer Engineering

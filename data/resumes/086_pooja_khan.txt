@@ -1,0 +1,18 @@
+Pooja Khan
+Frontend Engineer
+
+Summary
+Frontend Engineer with 1 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Next.js, Accessibility, TanStack Query, Docker, Zustand, AWS
+
+Experience
+Jan 2025 - Present, Example Systems
+- Built customer-facing features using React and TypeScript.
+- Improved release quality and performance with JavaScript.
+- Designed and maintained modules in Next.js, working closely with designers.
+- Built customer-facing features using Docker and AWS.
+
+Education
+B.E. Computer Engineering

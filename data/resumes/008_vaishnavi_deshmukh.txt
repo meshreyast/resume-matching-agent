@@ -1,0 +1,16 @@
+Vaishnavi Deshmukh
+Junior Web Developer
+
+Summary
+Junior Web Developer with 1 years of experience.
+
+Skills
+JavaScript, HTML, React, Tailwind CSS, Figma, Git
+
+Experience
+Jan 2025 - Present, Example Systems
+- Built customer-facing features using HTML and React.
+- Improved release quality and performance with Tailwind CSS.
+
+Education
+B.E. Computer Engineering

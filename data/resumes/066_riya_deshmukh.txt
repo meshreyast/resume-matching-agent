@@ -1,0 +1,15 @@
+Riya Deshmukh
+Backend Engineer
+
+Summary
+Backend Engineer with 2 years of experience.
+
+Skills
+Java, Spring Boot, SQL, REST APIs, Docker
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using Spring Boot and SQL.
+
+Education
+B.E. Computer Engineering

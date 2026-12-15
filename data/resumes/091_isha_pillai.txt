@@ -1,0 +1,15 @@
+Isha Pillai
+Full Stack Developer
+
+Summary
+Full Stack Developer with 3 years of experience.
+
+Skills
+Node.js, JavaScript, Spring Boot
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using JavaScript and Spring Boot.
+
+Education
+B.E. Computer Engineering

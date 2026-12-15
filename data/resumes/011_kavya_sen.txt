@@ -1,0 +1,15 @@
+Kavya Sen
+Junior Web Developer
+
+Summary
+Junior Web Developer with 2 years of experience.
+
+Skills
+JavaScript, HTML, CSS, Git, Figma
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using HTML and CSS.
+
+Education
+B.E. Computer Engineering

@@ -1,0 +1,15 @@
+Aditi Mehta
+Frontend Engineer
+
+Summary
+Frontend Engineer with 5 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Next.js, Docker
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using TypeScript and CSS.
+
+Education
+B.E. Computer Engineering

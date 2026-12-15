@@ -1,0 +1,15 @@
+Sameer Sen
+Backend Engineer
+
+Summary
+Backend Engineer with 2 years of experience.
+
+Skills
+Java, Spring Boot, SQL, REST APIs
+
+Experience
+Jan 2024 - Present, Example Systems
+- Improved release quality and performance with REST APIs.
+
+Education
+B.E. Computer Engineering

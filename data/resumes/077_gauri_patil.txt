@@ -1,0 +1,17 @@
+Gauri Patil
+Frontend Engineer
+
+Summary
+Frontend Engineer with 10 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Cypress, AWS, Jest
+
+Experience
+Jan 2016 - Present, Example Systems
+- Built customer-facing features using React and JavaScript.
+- Improved release quality and performance with HTML.
+- Designed and maintained modules in Cypress, working closely with designers.
+
+Education
+B.E. Computer Engineering

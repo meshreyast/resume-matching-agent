@@ -1,0 +1,15 @@
+Uday Patil
+Full Stack Developer
+
+Summary
+Full Stack Developer with 8 years of experience.
+
+Skills
+React, Node.js, JavaScript, TypeScript, Jest, Docker
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using React and Docker.
+
+Education
+B.E. Computer Engineering

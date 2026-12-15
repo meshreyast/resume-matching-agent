@@ -1,0 +1,17 @@
+Isha Sen
+Full Stack Developer
+
+Summary
+Full Stack Developer with 7 years of experience.
+
+Skills
+React, Node.js, JavaScript, AWS, Docker, MongoDB
+
+Experience
+Jan 2019 - Present, Example Systems
+- Built customer-facing features using React and Node.js.
+- Improved release quality and performance with JavaScript.
+- Designed and maintained modules in Docker, working closely with designers.
+
+Education
+B.E. Computer Engineering

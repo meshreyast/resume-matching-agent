@@ -1,0 +1,17 @@
+Meera Sen
+Frontend Engineer
+
+Summary
+Frontend Engineer with 3 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Redux, REST APIs, Accessibility, MUI, AWS
+
+Experience
+Jan 2023 - Present, Example Systems
+- Built customer-facing features using React and HTML.
+- Improved release quality and performance with CSS.
+- Improved release quality and performance with Accessibility.
+
+Education
+B.E. Computer Engineering

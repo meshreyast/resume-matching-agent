@@ -1,0 +1,15 @@
+Chirag Sen
+Frontend Engineer
+
+Summary
+Frontend Engineer with 4 years of experience.
+
+Skills
+React, TypeScript, HTML, CSS, REST APIs
+
+Experience
+Jan 2022 - Present, Example Systems
+- Built customer-facing features using React and REST APIs.
+
+Education
+B.E. Computer Engineering

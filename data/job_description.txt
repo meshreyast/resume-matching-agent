@@ -1,0 +1,13 @@
+Senior Frontend Engineer
+
+We are hiring a frontend engineer with 4+ years of experience.
+
+Must have:
+- React and TypeScript
+- Redux for state management
+- REST API integration
+
+Nice to have:
+- Jest or Cypress testing
+- Docker
+- Experience mentoring others

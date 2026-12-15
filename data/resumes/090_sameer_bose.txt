@@ -1,0 +1,16 @@
+Sameer Bose
+Full Stack Developer
+
+Summary
+Full Stack Developer with 2 years of experience.
+
+Skills
+React, Node.js, JavaScript, REST APIs, Spring Boot, SQL, MongoDB
+
+Experience
+Jan 2024 - Present, Example Systems
+- Built customer-facing features using React and Node.js.
+- Improved release quality and performance with JavaScript.
+
+Education
+B.E. Computer Engineering

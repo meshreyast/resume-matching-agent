@@ -1,0 +1,15 @@
+Chirag Deshmukh
+Frontend Engineer
+
+Summary
+Frontend Engineer with 3 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, Next.js
+
+Experience
+Jan 2023 - Present, Example Systems
+- Improved release quality and performance with HTML.
+
+Education
+B.E. Computer Engineering

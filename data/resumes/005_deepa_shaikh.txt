@@ -1,0 +1,15 @@
+Deepa Shaikh
+Frontend Engineer
+
+Summary
+Frontend Engineer with 4 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Redux
+
+Experience
+Jan 2022 - Present, Example Systems
+- Built customer-facing features using CSS and Redux.
+
+Education
+B.E. Computer Engineering

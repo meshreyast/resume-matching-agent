@@ -1,0 +1,18 @@
+Sana Reddy
+Full Stack Developer
+
+Summary
+Full Stack Developer with 10 years of experience.
+
+Skills
+JavaScript, Spring Boot, MongoDB, Jest, SQL, REST APIs, TypeScript
+
+Experience
+Jan 2016 - Present, Example Systems
+- Built customer-facing features using Spring Boot and MongoDB.
+- Improved release quality and performance with Jest.
+- Improved release quality and performance with TypeScript.
+- Mentored two developers and led a team through quarterly releases.
+
+Education
+B.E. Computer Engineering

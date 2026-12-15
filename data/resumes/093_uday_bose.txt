@@ -1,0 +1,15 @@
+Uday Bose
+Angular Developer
+
+Summary
+Angular Developer with 7 years of experience.
+
+Skills
+TypeScript, HTML, Jest
+
+Experience
+Jan 2019 - Present, Example Systems
+- Improved release quality and performance with Jest.
+
+Education
+B.E. Computer Engineering

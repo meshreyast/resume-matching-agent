@@ -1,0 +1,15 @@
+Jane Fernandes
+Frontend Engineer
+
+Summary
+Frontend Engineer with 4 years of experience.
+
+Skills
+React, TypeScript, Redux, JavaScript, GraphQL, Tailwind CSS, CSS
+
+Experience
+Jan 2022 - Present, Example Systems
+- Built customer-facing features using React and Tailwind CSS.
+
+Education
+B.E. Computer Engineering

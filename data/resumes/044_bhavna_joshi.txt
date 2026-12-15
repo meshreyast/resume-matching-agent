@@ -1,0 +1,15 @@
+Bhavna Joshi
+Frontend Engineer
+
+Summary
+Frontend Engineer with 5 years of experience.
+
+Skills
+React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+
+Experience
+Jan 2021 - Present, Example Systems
+- Improved release quality and performance with JavaScript.
+
+Education
+B.E. Computer Engineering

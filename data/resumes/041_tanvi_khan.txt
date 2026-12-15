@@ -1,0 +1,16 @@
+Tanvi Khan
+Full Stack Developer
+
+Summary
+Full Stack Developer with 1 years of experience.
+
+Skills
+Node.js, JavaScript, Spring Boot, TypeScript
+
+Experience
+Jan 2025 - Present, Example Systems
+- Built customer-facing features using Node.js and JavaScript.
+- Improved release quality and performance with Spring Boot.
+
+Education
+B.E. Computer Engineering

@@ -1,0 +1,15 @@
+Riya Das
+Python Developer
+
+Summary
+Python Developer with 5 years of experience.
+
+Skills
+Python, Django, SQL, REST APIs, Docker
+
+Experience
+Jan 2021 - Present, Example Systems
+- Built customer-facing features using Python and SQL.
+
+Education
+B.E. Computer Engineering

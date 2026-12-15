@@ -1,0 +1,16 @@
+Chirag Iyer
+Full Stack Developer
+
+Summary
+Full Stack Developer with 8 years of experience.
+
+Skills
+React, Node.js, JavaScript, Spring Boot, SQL
+
+Experience
+Jan 2018 - Present, Example Systems
+- Built customer-facing features using React and JavaScript.
+- Improved release quality and performance with SQL.
+
+Education
+B.E. Computer Engineering

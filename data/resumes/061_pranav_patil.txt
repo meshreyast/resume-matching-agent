@@ -1,0 +1,16 @@
+Pranav Patil
+Full Stack Developer
+
+Summary
+Full Stack Developer with 1 years of experience.
+
+Skills
+React, Node.js, JavaScript, MongoDB, REST APIs, Spring Boot, AWS
+
+Experience
+Jan 2025 - Present, Example Systems
+- Built customer-facing features using React and Node.js.
+- Improved release quality and performance with REST APIs.
+
+Education
+B.E. Computer Engineering

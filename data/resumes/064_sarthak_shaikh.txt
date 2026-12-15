@@ -1,0 +1,16 @@
+Sarthak Shaikh
+Full Stack Developer
+
+Summary
+Full Stack Developer with 10 years of experience.
+
+Skills
+React, Node.js, JavaScript, REST APIs
+
+Experience
+Jan 2016 - Present, Example Systems
+- Built customer-facing features using React and Node.js.
+- Improved release quality and performance with REST APIs.
+
+Education
+B.E. Computer Engineering
